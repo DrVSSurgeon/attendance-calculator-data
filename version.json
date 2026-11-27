@@ -1,0 +1,15 @@
+{
+  "latestVersionCode": 200,
+  "latestVersionName": "2.0.0",
+  "minRequiredVersionCode": 200,
+  "forceUpdate": true,
+  "title": "Important Update Available",
+  "changelog": [
+    "New calm design & unified Edit Schedule",
+    "Automatic daily & monthly AccSoft audits",
+    "Multi-batch support (2022–2026) & live schedule updates"
+  ],
+  "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.0/Attendance-Calculator.apk",
+  "sha256": "be92dfb3a3b1749cd1dd28d661acd5f7ceb35dc0663462bb8be9c9a3f5e17fb8",
+  "publishedAt": "2026-11-27T20:17:33.053Z"
+}

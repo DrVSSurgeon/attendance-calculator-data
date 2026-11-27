@@ -1,0 +1,2804 @@
+{
+  "schemaVersion": 1,
+  "batchId": "2023",
+  "label": "2023 Batch (MBBS Final Part-II)",
+  "institutionTitle": "LNMC & RC, Bhopal",
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "courseStart": "2026-09-16",
+  "courseEnd": "2028-01-31",
+  "rollMapping": {
+    "minRoll": 1,
+    "maxRoll": 250,
+    "displayOrder": [
+      "phase1Batch",
+      "phase2SubBatch"
+    ],
+    "phases": [
+      {
+        "phaseId": "phase1",
+        "label": "Phase I Batch",
+        "targetField": "phase1Batch",
+        "rules": [
+          {
+            "batch": "A",
+            "min": 1,
+            "max": 31
+          },
+          {
+            "batch": "B",
+            "min": 32,
+            "max": 62
+          },
+          {
+            "batch": "C",
+            "min": 63,
+            "max": 93
+          },
+          {
+            "batch": "D",
+            "min": 94,
+            "max": 124
+          },
+          {
+            "batch": "E",
+            "min": 125,
+            "max": 155
+          },
+          {
+            "batch": "F",
+            "min": 156,
+            "max": 186
+          },
+          {
+            "batch": "G",
+            "min": 187,
+            "max": 218
+          },
+          {
+            "batch": "H",
+            "min": 219,
+            "max": 250
+          }
+        ]
+      },
+      {
+        "phaseId": "phase2",
+        "label": "Phase II Sub-batch",
+        "targetField": "phase2SubBatch",
+        "rules": [
+          {
+            "batch": "A",
+            "subBatch": "A1",
+            "min": 1,
+            "max": 25
+          },
+          {
+            "batch": "A",
+            "subBatch": "A2",
+            "min": 26,
+            "max": 50
+          },
+          {
+            "batch": "B",
+            "subBatch": "B1",
+            "min": 51,
+            "max": 75
+          },
+          {
+            "batch": "B",
+            "subBatch": "B2",
+            "min": 76,
+            "max": 100
+          },
+          {
+            "batch": "C",
+            "subBatch": "C1",
+            "min": 101,
+            "max": 125
+          },
+          {
+            "batch": "C",
+            "subBatch": "C2",
+            "min": 126,
+            "max": 150
+          },
+          {
+            "batch": "D",
+            "subBatch": "D1",
+            "min": 151,
+            "max": 175
+          },
+          {
+            "batch": "D",
+            "subBatch": "D2",
+            "min": 176,
+            "max": 200
+          },
+          {
+            "batch": "E",
+            "subBatch": "E1",
+            "min": 201,
+            "max": 225
+          },
+          {
+            "batch": "E",
+            "subBatch": "E2",
+            "min": 226,
+            "max": 250
+          }
+        ]
+      }
+    ]
+  },
+  "phases": [
+    {
+      "id": "phase1",
+      "name": "Phase I (16 Sep 2026 – 28 Feb 2027)",
+      "start": "2026-09-16",
+      "end": "2027-02-28",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PSYCHIATRY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "AETCOM MODULE",
+            "category": "module"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PAEDIATRICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "ENT",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PAEDIATRICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OPHTHALMOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phase2a",
+      "name": "Phase II-A (01 Mar – 14 Apr 2027)",
+      "start": "2027-03-01",
+      "end": "2027-04-14",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "RADIO-DIAGNOSIS",
+            "category": "theory"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PSYCHIATRY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "AETCOM MODULE",
+            "category": "module"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "RESPIRATORY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "ENT",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "DERMATOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OPHTHALMOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phase2b",
+      "name": "Phase II-B (15 Apr – 31 Aug 2027)",
+      "start": "2027-04-15",
+      "end": "2027-08-31",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "RADIO-DIAGNOSIS",
+            "category": "theory"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PSYCHIATRY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PAEDIATRICS",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "RESPIRATORY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "ORTHOPAEDICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "ENT",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "DERMATOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OPHTHALMOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phase3",
+      "name": "Phase III (01 Sep 2027 – 31 Jan 2028)",
+      "start": "2027-09-01",
+      "end": "2028-01-31",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "RADIO-DIAGNOSIS",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "ANAESTHESIA",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PAEDIATRICS",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "RESPIRATORY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "ANAESTHESIA",
+            "category": "theory"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PAEDIATRICS",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "ENT",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "RESPIRATORY MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "DERMATOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "OPHTHALMOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PANDEMIC MODULE",
+            "category": "module"
+          }
+        ]
+      }
+    }
+  ],
+  "postings": [
+    {
+      "id": "p1_1_A",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_1_B",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_1_C",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_1_D",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_1_E",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_1_F",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_1_G",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_1_H",
+      "start": "2026-09-16",
+      "end": "2026-10-13",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_2_B",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_2_C",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_2_D",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_2_E",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_2_F",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_2_G",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_2_H",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_2_A",
+      "start": "2026-10-14",
+      "end": "2026-11-10",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_3_C",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_3_D",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_3_E",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_3_F",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_3_G",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_3_H",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_3_A",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_3_B",
+      "start": "2026-11-11",
+      "end": "2026-12-08",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_4_D",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_4_E",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_4_F",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_4_G",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_4_H",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_4_A",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_4_B",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_4_C",
+      "start": "2026-12-09",
+      "end": "2027-01-05",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_5_E",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_5_F",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_5_G",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_5_H",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_5_A",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_5_B",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_5_C",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_5_D",
+      "start": "2027-01-06",
+      "end": "2027-02-02",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_6_F",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_6_G",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_6_H",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_6_A",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_6_B",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_6_C",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_6_D",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_6_E",
+      "start": "2027-02-03",
+      "end": "2027-03-02",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_7_G",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p1_7_H",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_7_A",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_7_B",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_7_C",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_7_D",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_7_E",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_7_F",
+      "start": "2027-03-03",
+      "end": "2027-03-30",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_8_H",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "H"
+    },
+    {
+      "id": "p1_8_A",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "A"
+    },
+    {
+      "id": "p1_8_B",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "B"
+    },
+    {
+      "id": "p1_8_C",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "C"
+    },
+    {
+      "id": "p1_8_D",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "ORTHOPAEDICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "D"
+    },
+    {
+      "id": "p1_8_E",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "E"
+    },
+    {
+      "id": "p1_8_F",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "F"
+    },
+    {
+      "id": "p1_8_G",
+      "start": "2027-03-31",
+      "end": "2027-04-27",
+      "subject": "PSYCHIATRY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 1,
+      "phase1Batch": "G"
+    },
+    {
+      "id": "p2_1_med_A",
+      "start": "2027-04-28",
+      "end": "2027-06-22",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "A"
+    },
+    {
+      "id": "p2_1_surg_B",
+      "start": "2027-04-28",
+      "end": "2027-06-22",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "B"
+    },
+    {
+      "id": "p2_1_obg_C",
+      "start": "2027-04-28",
+      "end": "2027-06-22",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "C"
+    },
+    {
+      "id": "p2_1a_anaes_D1",
+      "start": "2027-04-28",
+      "end": "2027-06-01",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    },
+    {
+      "id": "p2_1a_resp_D2",
+      "start": "2027-04-28",
+      "end": "2027-06-01",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_1b_anaes_D2",
+      "start": "2027-06-02",
+      "end": "2027-06-22",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_1b_resp_D1",
+      "start": "2027-06-02",
+      "end": "2027-06-22",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    },
+    {
+      "id": "p2_1a_derm_E1",
+      "start": "2027-04-28",
+      "end": "2027-05-25",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_1a_paed_E1",
+      "start": "2027-05-26",
+      "end": "2027-06-01",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_1a_radio_E2",
+      "start": "2027-04-28",
+      "end": "2027-05-25",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_1a_emerg_E2",
+      "start": "2027-05-26",
+      "end": "2027-06-01",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_1b_derm_E2",
+      "start": "2027-06-02",
+      "end": "2027-06-15",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_1b_paed_E2",
+      "start": "2027-06-16",
+      "end": "2027-06-22",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_1b_radio_E1",
+      "start": "2027-06-02",
+      "end": "2027-06-15",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_1b_emerg_E1",
+      "start": "2027-06-16",
+      "end": "2027-06-22",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_2_med_B",
+      "start": "2027-06-23",
+      "end": "2027-08-03",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "B"
+    },
+    {
+      "id": "p2_2_surg_C",
+      "start": "2027-06-23",
+      "end": "2027-08-03",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "C"
+    },
+    {
+      "id": "p2_2_obg_D",
+      "start": "2027-06-23",
+      "end": "2027-08-03",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "D"
+    },
+    {
+      "id": "p2_2a_anaes_E1",
+      "start": "2027-06-23",
+      "end": "2027-07-13",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_2a_resp_E2",
+      "start": "2027-06-23",
+      "end": "2027-07-13",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_2b_anaes_E2",
+      "start": "2027-07-14",
+      "end": "2027-08-03",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E2"
+    },
+    {
+      "id": "p2_2b_resp_E1",
+      "start": "2027-07-14",
+      "end": "2027-08-03",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "E1"
+    },
+    {
+      "id": "p2_2a_derm_A1",
+      "start": "2027-06-23",
+      "end": "2027-07-06",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_2a_paed_A1",
+      "start": "2027-07-07",
+      "end": "2027-07-13",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_2a_radio_A2",
+      "start": "2027-06-23",
+      "end": "2027-07-06",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_2a_emerg_A2",
+      "start": "2027-07-07",
+      "end": "2027-07-13",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_2b_derm_A2",
+      "start": "2027-07-14",
+      "end": "2027-07-27",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_2b_paed_A2",
+      "start": "2027-07-28",
+      "end": "2027-08-03",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_2b_radio_A1",
+      "start": "2027-07-14",
+      "end": "2027-07-27",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_2b_emerg_A1",
+      "start": "2027-07-28",
+      "end": "2027-08-03",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_3_med_C",
+      "start": "2027-08-04",
+      "end": "2027-09-21",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "C"
+    },
+    {
+      "id": "p2_3_surg_D",
+      "start": "2027-08-04",
+      "end": "2027-09-21",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "D"
+    },
+    {
+      "id": "p2_3_obg_E",
+      "start": "2027-08-04",
+      "end": "2027-09-21",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "E"
+    },
+    {
+      "id": "p2_3a_anaes_A1",
+      "start": "2027-08-04",
+      "end": "2027-08-24",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_3a_resp_A2",
+      "start": "2027-08-04",
+      "end": "2027-08-24",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_3b_anaes_A2",
+      "start": "2027-08-25",
+      "end": "2027-09-21",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A2"
+    },
+    {
+      "id": "p2_3b_resp_A1",
+      "start": "2027-08-25",
+      "end": "2027-09-21",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "A1"
+    },
+    {
+      "id": "p2_3a_derm_B1",
+      "start": "2027-08-04",
+      "end": "2027-08-17",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_3a_paed_B1",
+      "start": "2027-08-18",
+      "end": "2027-08-24",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_3a_radio_B2",
+      "start": "2027-08-04",
+      "end": "2027-08-17",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_3a_emerg_B2",
+      "start": "2027-08-18",
+      "end": "2027-08-24",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_3b_derm_B2",
+      "start": "2027-08-25",
+      "end": "2027-09-14",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_3b_paed_B2",
+      "start": "2027-09-15",
+      "end": "2027-09-21",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_3b_radio_B1",
+      "start": "2027-08-25",
+      "end": "2027-09-14",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_3b_emerg_B1",
+      "start": "2027-09-15",
+      "end": "2027-09-21",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_4_med_D",
+      "start": "2027-09-22",
+      "end": "2027-11-02",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "D"
+    },
+    {
+      "id": "p2_4_surg_E",
+      "start": "2027-09-22",
+      "end": "2027-11-02",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "E"
+    },
+    {
+      "id": "p2_4_obg_A",
+      "start": "2027-09-22",
+      "end": "2027-11-02",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "A"
+    },
+    {
+      "id": "p2_4a_anaes_B1",
+      "start": "2027-09-22",
+      "end": "2027-10-12",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_4a_resp_B2",
+      "start": "2027-09-22",
+      "end": "2027-10-12",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_4b_anaes_B2",
+      "start": "2027-10-13",
+      "end": "2027-11-02",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B2"
+    },
+    {
+      "id": "p2_4b_resp_B1",
+      "start": "2027-10-13",
+      "end": "2027-11-02",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "B1"
+    },
+    {
+      "id": "p2_4a_derm_C1",
+      "start": "2027-09-22",
+      "end": "2027-10-05",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_4a_paed_C1",
+      "start": "2027-10-06",
+      "end": "2027-10-12",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_4a_radio_C2",
+      "start": "2027-09-22",
+      "end": "2027-10-05",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_4a_emerg_C2",
+      "start": "2027-10-06",
+      "end": "2027-10-12",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_4b_derm_C2",
+      "start": "2027-10-13",
+      "end": "2027-10-26",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_4b_paed_C2",
+      "start": "2027-10-27",
+      "end": "2027-11-02",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_4b_radio_C1",
+      "start": "2027-10-13",
+      "end": "2027-10-26",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_4b_emerg_C1",
+      "start": "2027-10-27",
+      "end": "2027-11-02",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_5_med_E",
+      "start": "2027-11-03",
+      "end": "2027-12-14",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "E"
+    },
+    {
+      "id": "p2_5_surg_A",
+      "start": "2027-11-03",
+      "end": "2027-12-14",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "A"
+    },
+    {
+      "id": "p2_5_obg_B",
+      "start": "2027-11-03",
+      "end": "2027-12-14",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2Batch": "B"
+    },
+    {
+      "id": "p2_5a_anaes_C1",
+      "start": "2027-11-03",
+      "end": "2027-11-23",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_5a_resp_C2",
+      "start": "2027-11-03",
+      "end": "2027-11-23",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_5b_anaes_C2",
+      "start": "2027-11-24",
+      "end": "2027-12-14",
+      "subject": "ANAESTHESIOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C2"
+    },
+    {
+      "id": "p2_5b_resp_C1",
+      "start": "2027-11-24",
+      "end": "2027-12-14",
+      "subject": "RESPIRATORY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "C1"
+    },
+    {
+      "id": "p2_5a_derm_D1",
+      "start": "2027-11-03",
+      "end": "2027-11-16",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    },
+    {
+      "id": "p2_5a_paed_D1",
+      "start": "2027-11-17",
+      "end": "2027-11-23",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    },
+    {
+      "id": "p2_5a_radio_D2",
+      "start": "2027-11-03",
+      "end": "2027-11-16",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_5a_emerg_D2",
+      "start": "2027-11-17",
+      "end": "2027-11-23",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_5b_derm_D2",
+      "start": "2027-11-24",
+      "end": "2027-12-07",
+      "subject": "DERMATOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_5b_paed_D2",
+      "start": "2027-12-08",
+      "end": "2027-12-14",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D2"
+    },
+    {
+      "id": "p2_5b_radio_D1",
+      "start": "2027-11-24",
+      "end": "2027-12-07",
+      "subject": "RADIO-DIAGNOSIS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    },
+    {
+      "id": "p2_5b_emerg_D1",
+      "start": "2027-12-08",
+      "end": "2027-12-14",
+      "subject": "EMERGENCY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "phase": 2,
+      "phase2SubBatch": "D1"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "lnmc_2026_09_25",
+      "start": "2026-09-25",
+      "end": "2026-09-25",
+      "name": "Declared College Off",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_02",
+      "start": "2026-10-02",
+      "end": "2026-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_19",
+      "start": "2026-10-19",
+      "end": "2026-10-19",
+      "name": "Declared College Off",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_20",
+      "start": "2026-10-20",
+      "end": "2026-10-20",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_11_06",
+      "start": "2026-11-06",
+      "end": "2026-11-10",
+      "name": "Diwali Vacation",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_11_24",
+      "start": "2026-11-24",
+      "end": "2026-11-24",
+      "name": "Guru Nanak Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_12_25",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_01_26",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_06",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "name": "Mahashivratri",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_10",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "name": "Eid-ul-Fitr",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_22",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_14",
+      "start": "2027-04-14",
+      "end": "2027-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_15",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "name": "Ram Navami",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_19",
+      "start": "2027-04-19",
+      "end": "2027-04-19",
+      "name": "Mahavir Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_05_01",
+      "start": "2027-05-01",
+      "end": "2027-05-14",
+      "name": "Summer Vacation",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_05_20",
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "name": "Buddha Purnima",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_06_15",
+      "start": "2027-06-15",
+      "end": "2027-06-15",
+      "name": "Muharram",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_08_17",
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "name": "Raksha Bandhan",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_08_25",
+      "start": "2027-08-25",
+      "end": "2027-08-25",
+      "name": "Janmashtami",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_09_01",
+      "start": "2027-09-01",
+      "end": "2027-09-07",
+      "name": "Sessional Examinations",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_02",
+      "start": "2027-10-02",
+      "end": "2027-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_09",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_29",
+      "start": "2027-10-29",
+      "end": "2027-10-30",
+      "name": "Diwali & Govardhan Puja",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_12_25",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_01",
+      "start": "2028-01-01",
+      "end": "2028-01-21",
+      "name": "Pre-University Examinations",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_22",
+      "start": "2028-01-22",
+      "end": "2028-01-31",
+      "name": "Post-Pre-U / Preparatory Leave",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_26",
+      "start": "2028-01-26",
+      "end": "2028-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_02_01",
+      "start": "2028-02-01",
+      "end": "2028-02-29",
+      "name": "No Classes / Postings (Feb 2028 Off)",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_03_11",
+      "start": "2028-03-11",
+      "end": "2028-03-11",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_04_14",
+      "start": "2028-04-14",
+      "end": "2028-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_08_15",
+      "start": "2028-08-15",
+      "end": "2028-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_09_27",
+      "start": "2028-09-27",
+      "end": "2028-09-27",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_10_02",
+      "start": "2028-10-02",
+      "end": "2028-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_10_17",
+      "start": "2028-10-17",
+      "end": "2028-10-17",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_12_25",
+      "start": "2028-12-25",
+      "end": "2028-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_01_26",
+      "start": "2029-01-26",
+      "end": "2029-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_03_01",
+      "start": "2029-03-01",
+      "end": "2029-03-01",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_04_14",
+      "start": "2029-04-14",
+      "end": "2029-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_08_15",
+      "start": "2029-08-15",
+      "end": "2029-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_10_02",
+      "start": "2029-10-02",
+      "end": "2029-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_10_17",
+      "start": "2029-10-17",
+      "end": "2029-10-17",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_11_05",
+      "start": "2029-11-05",
+      "end": "2029-11-05",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_12_25",
+      "start": "2029-12-25",
+      "end": "2029-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_01_26",
+      "start": "2030-01-26",
+      "end": "2030-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_03_19",
+      "start": "2030-03-19",
+      "end": "2030-03-19",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_04_14",
+      "start": "2030-04-14",
+      "end": "2030-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_08_15",
+      "start": "2030-08-15",
+      "end": "2030-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_02",
+      "start": "2030-10-02",
+      "end": "2030-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_06",
+      "start": "2030-10-06",
+      "end": "2030-10-06",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_26",
+      "start": "2030-10-26",
+      "end": "2030-10-26",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_12_25",
+      "start": "2030-12-25",
+      "end": "2030-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    }
+  ],
+  "defaultExams": [
+    {
+      "id": "lnmc_sessional_2027-09-01",
+      "dateYMD": "2027-09-01",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_sessional_2027-09-02",
+      "dateYMD": "2027-09-02",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_sessional_2027-09-03",
+      "dateYMD": "2027-09-03",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_sessional_2027-09-04",
+      "dateYMD": "2027-09-04",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_sessional_2027-09-06",
+      "dateYMD": "2027-09-06",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_sessional_2027-09-07",
+      "dateYMD": "2027-09-07",
+      "title": "Sessional Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-01",
+      "dateYMD": "2028-01-01",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-03",
+      "dateYMD": "2028-01-03",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-04",
+      "dateYMD": "2028-01-04",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-05",
+      "dateYMD": "2028-01-05",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-06",
+      "dateYMD": "2028-01-06",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-07",
+      "dateYMD": "2028-01-07",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-08",
+      "dateYMD": "2028-01-08",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-10",
+      "dateYMD": "2028-01-10",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-11",
+      "dateYMD": "2028-01-11",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-12",
+      "dateYMD": "2028-01-12",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-13",
+      "dateYMD": "2028-01-13",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-14",
+      "dateYMD": "2028-01-14",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-15",
+      "dateYMD": "2028-01-15",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-17",
+      "dateYMD": "2028-01-17",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-18",
+      "dateYMD": "2028-01-18",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-19",
+      "dateYMD": "2028-01-19",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-20",
+      "dateYMD": "2028-01-20",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_preu_2028-01-21",
+      "dateYMD": "2028-01-21",
+      "title": "Pre-University Exam",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    }
+  ],
+  "defaultDisabledSubjects": {
+    "AETCOM MODULE": true,
+    "PANDEMIC MODULE": true
+  }
+}

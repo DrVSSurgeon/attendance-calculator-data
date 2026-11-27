@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "batchId": "2025",
+  "label": "2025 Batch",
+  "institutionTitle": "LNMC & RC, Bhopal",
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "courseStart": "2027-09-01",
+  "courseEnd": "2029-01-31",
+  "rollMapping": {
+    "minRoll": 1,
+    "maxRoll": 250,
+    "displayOrder": [
+      "phase1Batch"
+    ],
+    "phases": [
+      {
+        "phaseId": "phase1",
+        "label": "Clinical Group",
+        "targetField": "phase1Batch",
+        "rules": [
+          {
+            "batch": "A",
+            "min": 1,
+            "max": 50
+          },
+          {
+            "batch": "B",
+            "min": 51,
+            "max": 100
+          },
+          {
+            "batch": "C",
+            "min": 101,
+            "max": 150
+          },
+          {
+            "batch": "D",
+            "min": 151,
+            "max": 200
+          },
+          {
+            "batch": "E",
+            "min": 201,
+            "max": 250
+          }
+        ]
+      }
+    ]
+  },
+  "phases": [],
+  "postings": [],
+  "holidays": [
+    {
+      "id": "lnmc_2026_09_25",
+      "start": "2026-09-25",
+      "end": "2026-09-25",
+      "name": "Declared College Off",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_02",
+      "start": "2026-10-02",
+      "end": "2026-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_19",
+      "start": "2026-10-19",
+      "end": "2026-10-19",
+      "name": "Declared College Off",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_10_20",
+      "start": "2026-10-20",
+      "end": "2026-10-20",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_11_06",
+      "start": "2026-11-06",
+      "end": "2026-11-10",
+      "name": "Diwali Vacation",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_11_24",
+      "start": "2026-11-24",
+      "end": "2026-11-24",
+      "name": "Guru Nanak Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2026_12_25",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_01_26",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_06",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "name": "Mahashivratri",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_10",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "name": "Eid-ul-Fitr",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_03_22",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_14",
+      "start": "2027-04-14",
+      "end": "2027-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_15",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "name": "Ram Navami",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_04_19",
+      "start": "2027-04-19",
+      "end": "2027-04-19",
+      "name": "Mahavir Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_05_01",
+      "start": "2027-05-01",
+      "end": "2027-05-14",
+      "name": "Summer Vacation",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_05_20",
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "name": "Buddha Purnima",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_06_15",
+      "start": "2027-06-15",
+      "end": "2027-06-15",
+      "name": "Muharram",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_08_17",
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "name": "Raksha Bandhan",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_08_25",
+      "start": "2027-08-25",
+      "end": "2027-08-25",
+      "name": "Janmashtami",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_09_01",
+      "start": "2027-09-01",
+      "end": "2027-09-07",
+      "name": "Sessional Examinations",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_02",
+      "start": "2027-10-02",
+      "end": "2027-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_09",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_10_29",
+      "start": "2027-10-29",
+      "end": "2027-10-30",
+      "name": "Diwali & Govardhan Puja",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2027_12_25",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_01",
+      "start": "2028-01-01",
+      "end": "2028-01-21",
+      "name": "Pre-University Examinations",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_22",
+      "start": "2028-01-22",
+      "end": "2028-01-31",
+      "name": "Post-Pre-U / Preparatory Leave",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_01_26",
+      "start": "2028-01-26",
+      "end": "2028-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc_2028_02_01",
+      "start": "2028-02-01",
+      "end": "2028-02-29",
+      "name": "No Classes / Postings (Feb 2028 Off)",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_03_11",
+      "start": "2028-03-11",
+      "end": "2028-03-11",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_04_14",
+      "start": "2028-04-14",
+      "end": "2028-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_08_15",
+      "start": "2028-08-15",
+      "end": "2028-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_09_27",
+      "start": "2028-09-27",
+      "end": "2028-09-27",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_10_02",
+      "start": "2028-10-02",
+      "end": "2028-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_10_17",
+      "start": "2028-10-17",
+      "end": "2028-10-17",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2028_12_25",
+      "start": "2028-12-25",
+      "end": "2028-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_01_26",
+      "start": "2029-01-26",
+      "end": "2029-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_03_01",
+      "start": "2029-03-01",
+      "end": "2029-03-01",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_04_14",
+      "start": "2029-04-14",
+      "end": "2029-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_08_15",
+      "start": "2029-08-15",
+      "end": "2029-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_10_02",
+      "start": "2029-10-02",
+      "end": "2029-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_10_17",
+      "start": "2029-10-17",
+      "end": "2029-10-17",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_11_05",
+      "start": "2029-11-05",
+      "end": "2029-11-05",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2029_12_25",
+      "start": "2029-12-25",
+      "end": "2029-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_01_26",
+      "start": "2030-01-26",
+      "end": "2030-01-26",
+      "name": "Republic Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_03_19",
+      "start": "2030-03-19",
+      "end": "2030-03-19",
+      "name": "Holi",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_04_14",
+      "start": "2030-04-14",
+      "end": "2030-04-14",
+      "name": "Dr. Ambedkar Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_08_15",
+      "start": "2030-08-15",
+      "end": "2030-08-15",
+      "name": "Independence Day",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_02",
+      "start": "2030-10-02",
+      "end": "2030-10-02",
+      "name": "Gandhi Jayanti",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_06",
+      "start": "2030-10-06",
+      "end": "2030-10-06",
+      "name": "Dussehra",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_10_26",
+      "start": "2030-10-26",
+      "end": "2030-10-26",
+      "name": "Diwali",
+      "source": "preset"
+    },
+    {
+      "id": "mp_2030_12_25",
+      "start": "2030-12-25",
+      "end": "2030-12-25",
+      "name": "Christmas",
+      "source": "preset"
+    }
+  ],
+  "defaultExams": []
+}

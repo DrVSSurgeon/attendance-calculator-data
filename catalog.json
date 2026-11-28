@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:22:59.651Z",
+  "updatedAt": "2026-11-28T21:11:36.094Z",
   "batches": [
     {
       "id": "2022",
@@ -36,9 +36,9 @@
       "id": "2025",
       "year": 2025,
       "label": "2025 Batch",
-      "status": "coming_soon",
+      "status": "active",
       "schemaVersion": 1,
-      "updatedAt": "2026-11-28T00:00:00Z",
+      "updatedAt": "2026-11-28T21:11:36.094Z",
       "schedulePath": "batches/lnmc_2025.json",
       "notes": "Uses Live AccSoft Mode and upgrades automatically once published."
     },

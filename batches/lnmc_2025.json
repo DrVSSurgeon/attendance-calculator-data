@@ -3,410 +3,2298 @@
   "batchId": "2025",
   "label": "2025 Batch",
   "institutionTitle": "LNMC & RC, Bhopal",
-  "updatedAt": "2026-11-28T00:00:00Z",
-  "courseStart": "2027-09-01",
-  "courseEnd": "2029-01-31",
+  "updatedAt": "2026-11-28T21:11:36.094Z",
+  "courseStart": "2026-09-21",
+  "courseEnd": "2027-06-30",
   "rollMapping": {
     "minRoll": 1,
-    "maxRoll": 250,
+    "maxRoll": 260,
     "displayOrder": [
-      "phase1Batch"
+      "pracBatch",
+      "phase1Batch",
+      "phase2SubBatch"
     ],
     "phases": [
       {
+        "phaseId": "prac",
+        "label": "Practical Batch (Tue/Thu/Sat 2–4 PM)",
+        "targetField": "pracBatch",
+        "rules": [
+          {
+            "batch": "A",
+            "groupTag": "PRAC_A",
+            "min": 1,
+            "max": 84
+          },
+          {
+            "batch": "B",
+            "groupTag": "PRAC_B",
+            "min": 85,
+            "max": 167
+          },
+          {
+            "batch": "C",
+            "groupTag": "PRAC_C",
+            "min": 168,
+            "max": 260
+          }
+        ]
+      },
+      {
         "phaseId": "phase1",
-        "label": "Clinical Group",
+        "label": "Rotation 1 Group (Sep 2026 – Feb 2027)",
         "targetField": "phase1Batch",
         "rules": [
           {
             "batch": "A",
+            "groupTag": "R1_A",
             "min": 1,
             "max": 50
           },
           {
             "batch": "B",
+            "groupTag": "R1_B",
             "min": 51,
             "max": 100
           },
           {
             "batch": "C",
+            "groupTag": "R1_C",
             "min": 101,
             "max": 150
           },
           {
             "batch": "D",
+            "groupTag": "R1_D",
             "min": 151,
             "max": 200
           },
           {
             "batch": "E",
+            "groupTag": "R1_E",
             "min": 201,
-            "max": 250
+            "max": 260
+          }
+        ]
+      },
+      {
+        "phaseId": "phase2",
+        "label": "Rotation 2 Group (Feb – Jun 2027)",
+        "targetField": "phase2SubBatch",
+        "rules": [
+          {
+            "batch": "A",
+            "subBatch": "A1",
+            "groupTag": "R2_A1",
+            "min": 1,
+            "max": 31
+          },
+          {
+            "batch": "A",
+            "subBatch": "A2",
+            "groupTag": "R2_A2",
+            "min": 32,
+            "max": 62
+          },
+          {
+            "batch": "B",
+            "subBatch": "B1",
+            "groupTag": "R2_B1",
+            "min": 63,
+            "max": 93
+          },
+          {
+            "batch": "B",
+            "subBatch": "B2",
+            "groupTag": "R2_B2",
+            "min": 94,
+            "max": 124
+          },
+          {
+            "batch": "C",
+            "subBatch": "C1",
+            "groupTag": "R2_C1",
+            "min": 125,
+            "max": 155
+          },
+          {
+            "batch": "C",
+            "subBatch": "C2",
+            "groupTag": "R2_C2",
+            "min": 156,
+            "max": 186
+          },
+          {
+            "batch": "D",
+            "subBatch": "D1",
+            "groupTag": "R2_D1",
+            "min": 187,
+            "max": 217
+          },
+          {
+            "batch": "D",
+            "subBatch": "D2",
+            "groupTag": "R2_D2",
+            "min": 218,
+            "max": 260
           }
         ]
       }
     ]
   },
-  "phases": [],
-  "postings": [],
+  "phases": [
+    {
+      "id": "block1",
+      "name": "Block 1 (21 Sep 2026 – 09 Jan 2027)",
+      "start": "2026-09-21",
+      "end": "2027-01-09",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "COMMUNITY MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_tue_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_tue_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_tue_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "FORENSIC MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_thu_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_thu_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_thu_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "FORENSIC MEDICINE",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t0",
+            "start": "08:00",
+            "end": "11:00",
+            "subject": "SPORTS & EXTRA CURRICULAR",
+            "category": "module"
+          },
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_sat_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_sat_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_sat_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "block2a",
+      "name": "Block 2-A Jan Override (11 Jan – 31 Jan 2027)",
+      "start": "2027-01-11",
+      "end": "2027-01-31",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "COMMUNITY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_tue_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_tue_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_tue_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_thu_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_thu_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_thu_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t5",
+            "start": "16:00",
+            "end": "17:00",
+            "subject": "SPORTS",
+            "category": "module"
+          }
+        ],
+        "6": [
+          {
+            "id": "t0a",
+            "start": "08:00",
+            "end": "09:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t0b",
+            "start": "09:00",
+            "end": "10:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t0c",
+            "start": "10:00",
+            "end": "11:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "AETCOM MODULE",
+            "category": "module"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory",
+            "alternateWeek": {
+              "evenSubject": "PATHOLOGY",
+              "oddSubject": "PHARMACOLOGY",
+              "anchorDate": "2027-01-16"
+            }
+          },
+          {
+            "id": "p_sat_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_sat_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_sat_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "block2b",
+      "name": "Block 2-B (01 Feb – 18 Apr 2027)",
+      "start": "2027-02-01",
+      "end": "2027-04-18",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "COMMUNITY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_tue_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_tue_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_tue_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "FORENSIC MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_thu_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_thu_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_thu_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t5",
+            "start": "16:00",
+            "end": "17:00",
+            "subject": "SPORTS",
+            "category": "module"
+          }
+        ],
+        "6": [
+          {
+            "id": "t0a",
+            "start": "08:00",
+            "end": "09:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t0b",
+            "start": "09:00",
+            "end": "10:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t0c",
+            "start": "10:00",
+            "end": "11:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "AETCOM MODULE",
+            "category": "module"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory",
+            "alternateWeek": {
+              "evenSubject": "PATHOLOGY",
+              "oddSubject": "PHARMACOLOGY",
+              "anchorDate": "2027-01-16"
+            }
+          },
+          {
+            "id": "p_sat_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_sat_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_sat_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "block3",
+      "name": "Block 3 (26 Apr – 30 Jun 2027)",
+      "start": "2027-04-26",
+      "end": "2027-06-30",
+      "weekly": {
+        "1": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "FORENSIC MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          }
+        ],
+        "2": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_tue_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_tue_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_tue_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "3": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "COMMUNITY MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          }
+        ],
+        "4": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_thu_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_thu_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_thu_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ],
+        "5": [
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "OBSTETRICS & GYNAECOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t3",
+            "start": "14:00",
+            "end": "15:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t4",
+            "start": "15:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          }
+        ],
+        "6": [
+          {
+            "id": "t0a",
+            "start": "08:00",
+            "end": "09:00",
+            "subject": "GENERAL MEDICINE",
+            "category": "theory"
+          },
+          {
+            "id": "t0b",
+            "start": "09:00",
+            "end": "10:00",
+            "subject": "GENERAL SURGERY",
+            "category": "theory"
+          },
+          {
+            "id": "t0c",
+            "start": "10:00",
+            "end": "11:00",
+            "subject": "MICROBIOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t1",
+            "start": "11:00",
+            "end": "12:00",
+            "subject": "PATHOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "t2",
+            "start": "12:00",
+            "end": "13:00",
+            "subject": "PHARMACOLOGY",
+            "category": "theory"
+          },
+          {
+            "id": "p_sat_a",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "MICROBIOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_A"
+          },
+          {
+            "id": "p_sat_b",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PHARMACOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_B"
+          },
+          {
+            "id": "p_sat_c",
+            "start": "14:00",
+            "end": "16:00",
+            "subject": "PATHOLOGY (PRACTICAL)",
+            "category": "practical",
+            "groupTag": "PRAC_C"
+          }
+        ]
+      }
+    }
+  ],
+  "postings": [
+    {
+      "id": "r1_w1_med_A",
+      "start": "2026-09-21",
+      "end": "2026-10-18",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "A",
+      "groupTag": "R1_A"
+    },
+    {
+      "id": "r1_w1_surg_B",
+      "start": "2026-09-21",
+      "end": "2026-10-18",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "B",
+      "groupTag": "R1_B"
+    },
+    {
+      "id": "r1_w1_obg_C",
+      "start": "2026-09-21",
+      "end": "2026-10-18",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "C",
+      "groupTag": "R1_C"
+    },
+    {
+      "id": "r1_w1_paed_D",
+      "start": "2026-09-21",
+      "end": "2026-10-18",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "D",
+      "groupTag": "R1_D"
+    },
+    {
+      "id": "r1_w1_cm_E",
+      "start": "2026-09-21",
+      "end": "2026-10-18",
+      "subject": "COMMUNITY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "E",
+      "groupTag": "R1_E"
+    },
+    {
+      "id": "r1_w2_med_B",
+      "start": "2026-10-19",
+      "end": "2026-11-15",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "B",
+      "groupTag": "R1_B"
+    },
+    {
+      "id": "r1_w2_surg_C",
+      "start": "2026-10-19",
+      "end": "2026-11-15",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "C",
+      "groupTag": "R1_C"
+    },
+    {
+      "id": "r1_w2_obg_D",
+      "start": "2026-10-19",
+      "end": "2026-11-15",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "D",
+      "groupTag": "R1_D"
+    },
+    {
+      "id": "r1_w2_paed_E",
+      "start": "2026-10-19",
+      "end": "2026-11-15",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "E",
+      "groupTag": "R1_E"
+    },
+    {
+      "id": "r1_w2_cm_A",
+      "start": "2026-10-19",
+      "end": "2026-11-15",
+      "subject": "COMMUNITY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "A",
+      "groupTag": "R1_A"
+    },
+    {
+      "id": "r1_w3_med_C",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "C",
+      "groupTag": "R1_C"
+    },
+    {
+      "id": "r1_w3_surg_D",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "D",
+      "groupTag": "R1_D"
+    },
+    {
+      "id": "r1_w3_obg_E",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "E",
+      "groupTag": "R1_E"
+    },
+    {
+      "id": "r1_w3_paed_A",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "A",
+      "groupTag": "R1_A"
+    },
+    {
+      "id": "r1_w3_cm_B",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
+      "subject": "COMMUNITY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "B",
+      "groupTag": "R1_B"
+    },
+    {
+      "id": "r1_w4_med_D",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "D",
+      "groupTag": "R1_D"
+    },
+    {
+      "id": "r1_w4_surg_E",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "E",
+      "groupTag": "R1_E"
+    },
+    {
+      "id": "r1_w4_obg_A",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "A",
+      "groupTag": "R1_A"
+    },
+    {
+      "id": "r1_w4_paed_B",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "B",
+      "groupTag": "R1_B"
+    },
+    {
+      "id": "r1_w4_cm_C",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "subject": "COMMUNITY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "C",
+      "groupTag": "R1_C"
+    },
+    {
+      "id": "r1_w5_med_E",
+      "start": "2027-01-18",
+      "end": "2027-02-14",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "E",
+      "groupTag": "R1_E"
+    },
+    {
+      "id": "r1_w5_surg_A",
+      "start": "2027-01-18",
+      "end": "2027-02-14",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "A",
+      "groupTag": "R1_A"
+    },
+    {
+      "id": "r1_w5_obg_B",
+      "start": "2027-01-18",
+      "end": "2027-02-14",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "B",
+      "groupTag": "R1_B"
+    },
+    {
+      "id": "r1_w5_paed_C",
+      "start": "2027-01-18",
+      "end": "2027-02-14",
+      "subject": "PAEDIATRICS (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "C",
+      "groupTag": "R1_C"
+    },
+    {
+      "id": "r1_w5_cm_D",
+      "start": "2027-01-18",
+      "end": "2027-02-14",
+      "subject": "COMMUNITY MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 1,
+      "phase1Batch": "D",
+      "groupTag": "R1_D"
+    },
+    {
+      "id": "r2_w1_med_A",
+      "start": "2027-02-15",
+      "end": "2027-03-14",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "A",
+      "groupTag": "R2_A"
+    },
+    {
+      "id": "r2_w1_ent_B",
+      "start": "2027-02-15",
+      "end": "2027-03-14",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "B",
+      "groupTag": "R2_B"
+    },
+    {
+      "id": "r2_w1_oph_C",
+      "start": "2027-02-15",
+      "end": "2027-03-14",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "C",
+      "groupTag": "R2_C"
+    },
+    {
+      "id": "r2_w2_med_B",
+      "start": "2027-03-15",
+      "end": "2027-04-11",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "B",
+      "groupTag": "R2_B"
+    },
+    {
+      "id": "r2_w2_ent_C",
+      "start": "2027-03-15",
+      "end": "2027-04-11",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "C",
+      "groupTag": "R2_C"
+    },
+    {
+      "id": "r2_w2_oph_D",
+      "start": "2027-03-15",
+      "end": "2027-04-11",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "D",
+      "groupTag": "R2_D"
+    },
+    {
+      "id": "r2_w3_med_C",
+      "start": "2027-04-12",
+      "end": "2027-05-29",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "C",
+      "groupTag": "R2_C"
+    },
+    {
+      "id": "r2_w3_ent_D",
+      "start": "2027-04-12",
+      "end": "2027-05-29",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "D",
+      "groupTag": "R2_D"
+    },
+    {
+      "id": "r2_w3_oph_A",
+      "start": "2027-04-12",
+      "end": "2027-05-29",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "A",
+      "groupTag": "R2_A"
+    },
+    {
+      "id": "r2_w4_med_D",
+      "start": "2027-05-30",
+      "end": "2027-06-26",
+      "subject": "GENERAL MEDICINE (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "D",
+      "groupTag": "R2_D"
+    },
+    {
+      "id": "r2_w4_ent_A",
+      "start": "2027-05-30",
+      "end": "2027-06-26",
+      "subject": "ENT (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "A",
+      "groupTag": "R2_A"
+    },
+    {
+      "id": "r2_w4_oph_B",
+      "start": "2027-05-30",
+      "end": "2027-06-26",
+      "subject": "OPHTHALMOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2Batch": "B",
+      "groupTag": "R2_B"
+    },
+    {
+      "id": "r2_s1_obg_D1",
+      "start": "2027-02-15",
+      "end": "2027-02-28",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "D1",
+      "groupTag": "R2_D1"
+    },
+    {
+      "id": "r2_s1_surg_D2",
+      "start": "2027-02-15",
+      "end": "2027-02-28",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "D2",
+      "groupTag": "R2_D2"
+    },
+    {
+      "id": "r2_s2_obg_D2",
+      "start": "2027-03-01",
+      "end": "2027-03-14",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "D2",
+      "groupTag": "R2_D2"
+    },
+    {
+      "id": "r2_s2_surg_D1",
+      "start": "2027-03-01",
+      "end": "2027-03-14",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "D1",
+      "groupTag": "R2_D1"
+    },
+    {
+      "id": "r2_s3_obg_A1",
+      "start": "2027-03-15",
+      "end": "2027-03-28",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "A1",
+      "groupTag": "R2_A1"
+    },
+    {
+      "id": "r2_s3_surg_A2",
+      "start": "2027-03-15",
+      "end": "2027-03-28",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "A2",
+      "groupTag": "R2_A2"
+    },
+    {
+      "id": "r2_s4_obg_A2",
+      "start": "2027-03-29",
+      "end": "2027-04-11",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "A2",
+      "groupTag": "R2_A2"
+    },
+    {
+      "id": "r2_s4_surg_A1",
+      "start": "2027-03-29",
+      "end": "2027-04-11",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "A1",
+      "groupTag": "R2_A1"
+    },
+    {
+      "id": "r2_s5_obg_B1",
+      "start": "2027-04-12",
+      "end": "2027-05-15",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "B1",
+      "groupTag": "R2_B1"
+    },
+    {
+      "id": "r2_s5_surg_B2",
+      "start": "2027-04-12",
+      "end": "2027-05-15",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "B2",
+      "groupTag": "R2_B2"
+    },
+    {
+      "id": "r2_s6_obg_B2",
+      "start": "2027-05-16",
+      "end": "2027-05-29",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "B2",
+      "groupTag": "R2_B2"
+    },
+    {
+      "id": "r2_s6_surg_B1",
+      "start": "2027-05-16",
+      "end": "2027-05-29",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "B1",
+      "groupTag": "R2_B1"
+    },
+    {
+      "id": "r2_s7_obg_C1",
+      "start": "2027-05-30",
+      "end": "2027-06-12",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "C1",
+      "groupTag": "R2_C1"
+    },
+    {
+      "id": "r2_s7_surg_C2",
+      "start": "2027-05-30",
+      "end": "2027-06-12",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "C2",
+      "groupTag": "R2_C2"
+    },
+    {
+      "id": "r2_s8_obg_C2",
+      "start": "2027-06-13",
+      "end": "2027-06-26",
+      "subject": "OBSTETRICS & GYNAECOLOGY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "C2",
+      "groupTag": "R2_C2"
+    },
+    {
+      "id": "r2_s8_surg_C1",
+      "start": "2027-06-13",
+      "end": "2027-06-26",
+      "subject": "GENERAL SURGERY (PRACTICAL)",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "daysOfWeek": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "phase": 2,
+      "phase2SubBatch": "C1",
+      "groupTag": "R2_C1"
+    }
+  ],
   "holidays": [
     {
-      "id": "lnmc_2026_09_25",
+      "id": "lnmc25_2026_09_25",
       "start": "2026-09-25",
       "end": "2026-09-25",
       "name": "Declared College Off",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_10_02",
+      "id": "lnmc25_2026_10_02",
       "start": "2026-10-02",
       "end": "2026-10-02",
       "name": "Gandhi Jayanti",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_10_19",
+      "id": "lnmc25_2026_10_19",
       "start": "2026-10-19",
       "end": "2026-10-19",
       "name": "Declared College Off",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_10_20",
+      "id": "lnmc25_2026_10_20",
       "start": "2026-10-20",
       "end": "2026-10-20",
       "name": "Dussehra",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_11_06",
+      "id": "lnmc25_2026_11_06",
       "start": "2026-11-06",
       "end": "2026-11-10",
       "name": "Diwali Vacation",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_11_24",
+      "id": "lnmc25_2026_11_24",
       "start": "2026-11-24",
       "end": "2026-11-24",
       "name": "Guru Nanak Jayanti",
       "source": "preset"
     },
     {
-      "id": "lnmc_2026_12_25",
+      "id": "lnmc25_2026_12_25",
       "start": "2026-12-25",
       "end": "2026-12-25",
       "name": "Christmas",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_01_26",
+      "id": "lnmc25_2027_01_26",
       "start": "2027-01-26",
       "end": "2027-01-26",
       "name": "Republic Day",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_03_06",
+      "id": "lnmc25_2027_03_06",
       "start": "2027-03-06",
       "end": "2027-03-06",
       "name": "Mahashivratri",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_03_10",
+      "id": "lnmc25_2027_03_10",
       "start": "2027-03-10",
       "end": "2027-03-10",
       "name": "Eid-ul-Fitr",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_03_22",
+      "id": "lnmc25_2027_03_22",
       "start": "2027-03-22",
       "end": "2027-03-22",
       "name": "Holi",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_04_14",
+      "id": "lnmc25_2027_04_14",
       "start": "2027-04-14",
       "end": "2027-04-14",
       "name": "Dr. Ambedkar Jayanti",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_04_15",
+      "id": "lnmc25_2027_04_15",
       "start": "2027-04-15",
       "end": "2027-04-15",
       "name": "Ram Navami",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_04_19",
+      "id": "lnmc25_2027_04_19",
       "start": "2027-04-19",
       "end": "2027-04-19",
       "name": "Mahavir Jayanti",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_05_01",
+      "id": "lnmc25_2027_05_01",
       "start": "2027-05-01",
       "end": "2027-05-14",
       "name": "Summer Vacation",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_05_20",
+      "id": "lnmc25_2027_05_20",
       "start": "2027-05-20",
       "end": "2027-05-20",
       "name": "Buddha Purnima",
       "source": "preset"
     },
     {
-      "id": "lnmc_2027_06_15",
+      "id": "lnmc25_2027_06_15",
       "start": "2027-06-15",
       "end": "2027-06-15",
       "name": "Muharram",
       "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_08_17",
-      "start": "2027-08-17",
-      "end": "2027-08-17",
-      "name": "Raksha Bandhan",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_08_25",
-      "start": "2027-08-25",
-      "end": "2027-08-25",
-      "name": "Janmashtami",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_09_01",
-      "start": "2027-09-01",
-      "end": "2027-09-07",
-      "name": "Sessional Examinations",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_10_02",
-      "start": "2027-10-02",
-      "end": "2027-10-02",
-      "name": "Gandhi Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_10_09",
-      "start": "2027-10-09",
-      "end": "2027-10-09",
-      "name": "Dussehra",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_10_29",
-      "start": "2027-10-29",
-      "end": "2027-10-30",
-      "name": "Diwali & Govardhan Puja",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2027_12_25",
-      "start": "2027-12-25",
-      "end": "2027-12-25",
-      "name": "Christmas",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2028_01_01",
-      "start": "2028-01-01",
-      "end": "2028-01-21",
-      "name": "Pre-University Examinations",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2028_01_22",
-      "start": "2028-01-22",
-      "end": "2028-01-31",
-      "name": "Post-Pre-U / Preparatory Leave",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2028_01_26",
-      "start": "2028-01-26",
-      "end": "2028-01-26",
-      "name": "Republic Day",
-      "source": "preset"
-    },
-    {
-      "id": "lnmc_2028_02_01",
-      "start": "2028-02-01",
-      "end": "2028-02-29",
-      "name": "No Classes / Postings (Feb 2028 Off)",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_03_11",
-      "start": "2028-03-11",
-      "end": "2028-03-11",
-      "name": "Holi",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_04_14",
-      "start": "2028-04-14",
-      "end": "2028-04-14",
-      "name": "Dr. Ambedkar Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_08_15",
-      "start": "2028-08-15",
-      "end": "2028-08-15",
-      "name": "Independence Day",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_09_27",
-      "start": "2028-09-27",
-      "end": "2028-09-27",
-      "name": "Dussehra",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_10_02",
-      "start": "2028-10-02",
-      "end": "2028-10-02",
-      "name": "Gandhi Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_10_17",
-      "start": "2028-10-17",
-      "end": "2028-10-17",
-      "name": "Diwali",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2028_12_25",
-      "start": "2028-12-25",
-      "end": "2028-12-25",
-      "name": "Christmas",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_01_26",
-      "start": "2029-01-26",
-      "end": "2029-01-26",
-      "name": "Republic Day",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_03_01",
-      "start": "2029-03-01",
-      "end": "2029-03-01",
-      "name": "Holi",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_04_14",
-      "start": "2029-04-14",
-      "end": "2029-04-14",
-      "name": "Dr. Ambedkar Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_08_15",
-      "start": "2029-08-15",
-      "end": "2029-08-15",
-      "name": "Independence Day",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_10_02",
-      "start": "2029-10-02",
-      "end": "2029-10-02",
-      "name": "Gandhi Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_10_17",
-      "start": "2029-10-17",
-      "end": "2029-10-17",
-      "name": "Dussehra",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_11_05",
-      "start": "2029-11-05",
-      "end": "2029-11-05",
-      "name": "Diwali",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2029_12_25",
-      "start": "2029-12-25",
-      "end": "2029-12-25",
-      "name": "Christmas",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_01_26",
-      "start": "2030-01-26",
-      "end": "2030-01-26",
-      "name": "Republic Day",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_03_19",
-      "start": "2030-03-19",
-      "end": "2030-03-19",
-      "name": "Holi",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_04_14",
-      "start": "2030-04-14",
-      "end": "2030-04-14",
-      "name": "Dr. Ambedkar Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_08_15",
-      "start": "2030-08-15",
-      "end": "2030-08-15",
-      "name": "Independence Day",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_10_02",
-      "start": "2030-10-02",
-      "end": "2030-10-02",
-      "name": "Gandhi Jayanti",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_10_06",
-      "start": "2030-10-06",
-      "end": "2030-10-06",
-      "name": "Dussehra",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_10_26",
-      "start": "2030-10-26",
-      "end": "2030-10-26",
-      "name": "Diwali",
-      "source": "preset"
-    },
-    {
-      "id": "mp_2030_12_25",
-      "start": "2030-12-25",
-      "end": "2030-12-25",
-      "name": "Christmas",
-      "source": "preset"
     }
   ],
-  "defaultExams": []
+  "defaultExams": [
+    {
+      "id": "lnmc25_pct1_2027-01-04",
+      "dateYMD": "2027-01-04",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct1_2027-01-05",
+      "dateYMD": "2027-01-05",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct1_2027-01-06",
+      "dateYMD": "2027-01-06",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct1_2027-01-07",
+      "dateYMD": "2027-01-07",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct1_2027-01-08",
+      "dateYMD": "2027-01-08",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct1_2027-01-09",
+      "dateYMD": "2027-01-09",
+      "title": "1st PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-19",
+      "dateYMD": "2027-04-19",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-20",
+      "dateYMD": "2027-04-20",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-21",
+      "dateYMD": "2027-04-21",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-22",
+      "dateYMD": "2027-04-22",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-23",
+      "dateYMD": "2027-04-23",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    },
+    {
+      "id": "lnmc25_pct2_2027-04-24",
+      "dateYMD": "2027-04-24",
+      "title": "2nd PCT",
+      "subjectKey": "GENERAL EXAM",
+      "category": "theory",
+      "status": "scheduled",
+      "source": "preset"
+    }
+  ]
 }

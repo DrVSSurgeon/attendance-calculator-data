@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T09:36:50.107Z",
+  "updatedAt": "2026-11-28T09:37:23.741Z",
   "blockedHashes": [
+    "2d8c3c93bfd916c8353e401cdbce4f70420be08b2867d7a9816606449ae70244",
     "ca6177b1c4790bd55518cefefe10ae388b0bb97c938f6da396c43d78204019bf",
     "fe0fb4787c16426ef54c9460f2500fa41ece6003db72cfc9d9ff825a4bf5334c"
   ]

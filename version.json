@@ -1,15 +1,15 @@
 {
-  "latestVersionCode": 203,
-  "latestVersionName": "2.0.3",
+  "latestVersionCode": 205,
+  "latestVersionName": "2.0.5",
   "minRequiredVersionCode": 203,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "title": "Play Protect Verified Update (v2.0.1)",
   "changelog": [
     "Full Google Play Protect compliance hardening",
     "Safe system browser update handoff preserving attendance & login",
     "Added Check for Updates in Settings & dismissible update banner"
   ],
-  "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.3/Attendance-Calculator.apk",
-  "sha256": "992dfe570b33c01de3e484cbd84aae979456227bee10f3afa6b06f57f701721f",
-  "publishedAt": "2026-11-28T09:29:47.439Z"
+  "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.5/Attendance-Calculator-.1.apk",
+  "sha256": "ff0d662a9878c6e37382276f6a86459de13224ca66a28541f119e97a3a4219a8",
+  "publishedAt": "2026-11-28T21:09:53.204Z"
 }

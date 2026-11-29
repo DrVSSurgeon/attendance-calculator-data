@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "batchId": "2024",
-  "label": "2024 Batch",
+  "label": "2024 Batch (MBBS Final Part-I)",
   "institutionTitle": "LNMC & RC, Bhopal",
-  "updatedAt": "2026-11-28T19:22:59.651Z",
+  "updatedAt": "2026-11-29T11:37:48.969Z",
   "courseStart": "2026-10-05",
   "courseEnd": "2027-07-31",
   "rollMapping": {
@@ -1421,5 +1421,21 @@
       "status": "scheduled",
       "source": "preset"
     }
-  ]
+  ],
+  "defaultDisabledSubjects": {
+    "FAP": true,
+    "AETCOM MODULE": true,
+    "PANDEMIC MODULE": true,
+    "EXTRA CURRICULAR ACTIVITIES": true,
+    "SPORTS": true,
+    "GENERAL MEDICINE (PRACTICAL)": true,
+    "GENERAL SURGERY (PRACTICAL)": true,
+    "OBSTETRICS & GYNAECOLOGY (PRACTICAL)": true,
+    "COMMUNITY MEDICINE (PRACTICAL)": true,
+    "ENT (PRACTICAL)": true,
+    "OPHTHALMOLOGY (PRACTICAL)": true,
+    "PSYCHIATRY (PRACTICAL)": true,
+    "PAEDIATRICS (PRACTICAL)": true,
+    "ORTHOPAEDICS (PRACTICAL)": true
+  }
 }

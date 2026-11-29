@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T21:11:36.094Z",
+  "updatedAt": "2026-11-29T11:37:48.969Z",
   "batches": [
     {
       "id": "2022",
@@ -25,10 +25,10 @@
     {
       "id": "2024",
       "year": 2024,
-      "label": "2024 Batch",
+      "label": "2024 Batch (MBBS Final Part-I)",
       "status": "active",
       "schemaVersion": 1,
-      "updatedAt": "2026-11-28T19:22:59.651Z",
+      "updatedAt": "2026-11-29T11:37:48.969Z",
       "schedulePath": "batches/lnmc_2024.json",
       "notes": "Uses Live AccSoft Mode and upgrades automatically once published."
     },

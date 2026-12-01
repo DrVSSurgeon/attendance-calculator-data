@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T03:25:53.725Z",
+  "updatedAt": "2026-12-01T17:57:28Z",
   "blockedHashes": [
     "2d8c3c93bfd916c8353e401cdbce4f70420be08b2867d7a9816606449ae70244",
     "b123c22c2992f2bad2d02fae0437e59df4ebd798b61395d8314f1553e79af235",
     "ca6177b1c4790bd55518cefefe10ae388b0bb97c938f6da396c43d78204019bf",
     "fe0fb4787c16426ef54c9460f2500fa41ece6003db72cfc9d9ff825a4bf5334c"
-  ]
+  ],
+  "appStatus": "active",
+  "blockedTitle": "DIAGNOSIS: IRREDEEMABLE DEADWEIGHT",
+  "blockedSubtitle": "Out of 1,250 students across five batches, you are one of the very few whose existence is irritating enough to revoke by hand. Uninstall. Do not attempt resuscitation, and do not waste oxygen asking the developer why.",
+  "friendBlockedTitle": "STILL BANNED. STILL UNWANTED.",
+  "friendBlockedSubtitle": "Borrowing a friend's phone doesn't fix your personality. Put their device down and count your own classes."
 }

@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 208,
-  "latestVersionName": "2.0.8",
-  "minRequiredVersionCode": 208,
-  "forceUpdate": true,
-  "title": "NEW FEATURES!",
+  "latestVersionCode": 210,
+  "latestVersionName": "2.1.0",
+  "minRequiredVersionCode": 210,
+  "forceUpdate": false,
+  "title": "Attendance Calculator v2.1.0",
   "changelog": [
-    "Attendance recovery count added",
-    "All absent marks listed under flag tab"
+    "Play Store release readiness & UI polish",
+    "Smart auto-disable for unrecorded 0-class subjects"
   ],
-  "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.8/Attendance-Calculator.apk",
-  "sha256": "dea87aac5eb3ee588136cc743a1cc53b70399d50efb76cab745b75114637e6cd",
-  "publishedAt": "2026-11-29T18:44:26.050Z"
+  "apkUrl": "https://play.google.com/store/apps/details?id=com.lnmc.attendancestudio",
+  "sha256": "",
+  "publishedAt": "2026-12-01T21:13:03Z"
 }

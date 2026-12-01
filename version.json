@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 208,
-  "latestVersionName": "2.0.8",
-  "minRequiredVersionCode": 208,
+  "latestVersionCode": 999,
+  "latestVersionName": "Beta Version has ended. See you in Play Store next week!",
+  "minRequiredVersionCode": 999,
   "forceUpdate": true,
   "title": "NEW FEATURES!",
   "changelog": [
@@ -10,5 +10,5 @@
   ],
   "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.8/Attendance-Calculator.apk",
   "sha256": "dea87aac5eb3ee588136cc743a1cc53b70399d50efb76cab745b75114637e6cd",
-  "publishedAt": "2026-11-29T18:44:26.050Z"
+  "publishedAt": "2026-12-01T09:02:00.128Z"
 }

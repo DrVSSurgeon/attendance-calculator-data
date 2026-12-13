@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:42:00.451Z",
+  "updatedAt": "2026-12-13T17:43:11.442Z",
   "schedules": [
     {
       "id": "cs_1797183660987",
@@ -35,8 +35,8 @@
         },
         {
           "id": "cs_1797183660987_slot_3",
-          "startTime": "14:00",
-          "endTime": "15:00",
+          "startTime": "15:00",
+          "endTime": "16:00",
           "label": "Fest Attendance",
           "subject": "Fest Attendance",
           "category": "module"

@@ -1,23 +1,29 @@
 {
-  "latestVersionCode": 223,
-  "latestVersionName": "2.2.5",
-  "latestNotes": "Leave Lab Phase 2 posting recovery, Today Whole Prof labels, Watch Tile previews & logo match, screenshots enabled with App Lock, Broadcast & Optional update support",
-  "recommendedVersionCode": 223,
-  "minRequiredVersionCode": 223,
-  "minSupportedVersionCode": 223,
-  "minRequiredVersionName": "2.2.5",
+  "latestVersionCode": 224,
+  "latestVersionName": "2.2.6",
+  "latestNotes": "Removed old users, offline version and fixed web version.",
+  "recommendedVersionCode": 224,
+  "minRequiredVersionCode": 224,
+  "minSupportedVersionCode": 224,
+  "minRequiredVersionName": "2.2.6",
   "forceUpdate": true,
-  "forceMessage": "Please update Attendance Calculator to v2.2.5 on Google Play. Leave Lab Phase 2 posting recovery, Today Whole Prof labels, Watch Tile previews & logo match, screenshots enabled with App Lock, Broadcast & Optional update support",
+  "forceMessage": "Please update Attendance Calculator to v2.2.6 on Google Play.",
   "optionalUpdatePrompt": false,
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.lnmc.attendancestudio",
   "title": "Update Required — Install from Google Play",
   "changelog": [
-    "Leave Lab Phase 2 posting recovery, Today Whole Prof labels, Watch Tile previews & logo match, screenshots enabled with App Lock, Broadcast & Optional update support"
+    "Removed old users, offline version and fixed web version."
   ],
   "apkUrl": "https://play.google.com/store/apps/details?id=com.lnmc.attendancestudio",
   "sha256": "dea87aac5eb3ee588136cc743a1cc53b70399d50efb76cab745b75114637e6cd",
-  "publishedAt": "2026-12-13T08:37:33.859Z",
+  "publishedAt": "2026-12-13T11:47:10.930Z",
   "versionHistory": [
+    {
+      "versionCode": 224,
+      "versionName": "2.2.6",
+      "notes": "Removed old users, offline version and fixed web version.",
+      "releasedAt": "2026-12-13T11:46:44.237Z"
+    },
     {
       "versionCode": 223,
       "versionName": "2.2.5",
@@ -65,6 +71,12 @@
     }
   ],
   "releaseLog": [
+    {
+      "versionCode": 224,
+      "versionName": "2.2.6",
+      "date": "2026-12-13",
+      "summary": "Removed old users, offline version and fixed web version."
+    },
     {
       "versionCode": 223,
       "versionName": "2.2.5",

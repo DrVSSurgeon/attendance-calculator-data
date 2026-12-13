@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-13T13:39:40.639Z",
+  "updatedAt": "2026-12-13T17:41:00.987Z",
   "schedules": [
+    {
+      "id": "cs_1797183660987",
+      "active": true,
+      "title": "College Fest",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "targetBatches": [
+        "2023",
+        "2024",
+        "2022"
+      ],
+      "replaceRegularTimetable": true,
+      "mode": "generic_count",
+      "dailyCount": 3,
+      "genericLabel": "Fest Attendance",
+      "slots": [
+        {
+          "id": "cs_1797183660987_slot_1",
+          "startTime": "11:00",
+          "endTime": "12:00",
+          "label": "Fest Attendance",
+          "subject": "Fest Attendance",
+          "category": "module"
+        },
+        {
+          "id": "cs_1797183660987_slot_2",
+          "startTime": "12:00",
+          "endTime": "13:00",
+          "label": "Fest Attendance",
+          "subject": "Fest Attendance",
+          "category": "module"
+        },
+        {
+          "id": "cs_1797183660987_slot_3",
+          "startTime": "14:00",
+          "endTime": "15:00",
+          "label": "Fest Attendance",
+          "subject": "Fest Attendance",
+          "category": "module"
+        }
+      ],
+      "createdAt": "2026-12-13T17:41:00.987Z"
+    },
     {
       "id": "cs_1797169180640",
       "active": true,

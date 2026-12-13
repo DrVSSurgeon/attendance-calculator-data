@@ -1,13 +1,65 @@
 {
-  "latestVersionCode": 216,
-  "latestVersionName": "2.1.6",
+  "latestVersionCode": 223,
+  "latestVersionName": "2.2.5",
+  "latestNotes": "Leave Lab Phase 2 posting recovery, Today Whole Prof labels, Watch Tile previews & logo match, screenshots enabled with App Lock, Broadcast & Optional update support",
   "minRequiredVersionCode": 210,
+  "minRequiredVersionName": "2.1.0",
   "forceUpdate": false,
-  "title": "Update Required — Install from Google Play",
+  "forceMessage": "This sideloaded version has been retired. Please uninstall it and install the official app from Google Play.",
+  "optionalUpdatePrompt": false,
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.lnmc.attendancestudio",
+  "title": "Update Required \u2014 Install from Google Play",
   "changelog": [
     "This sideloaded version has been retired. Please uninstall it and install the official app from Google Play."
   ],
-  "apkUrl": "https://github.com/DrVSSurgeon/attendance-calculator-data/releases/download/v2.0.8/Attendance-Calculator.apk",
+  "apkUrl": "https://play.google.com/store/apps/details?id=com.lnmc.attendancestudio",
   "sha256": "dea87aac5eb3ee588136cc743a1cc53b70399d50efb76cab745b75114637e6cd",
-  "publishedAt": "2026-12-03T09:03:00Z"
+  "publishedAt": "2026-12-13T07:45:37Z",
+  "versionHistory": [
+    {
+      "versionCode": 223,
+      "versionName": "2.2.5",
+      "notes": "Leave Lab Phase 2 posting recovery, Today Whole Prof labels, Watch Tile previews & logo match, screenshots enabled with App Lock, Broadcast & Optional update support"
+    },
+    {
+      "versionCode": 222,
+      "versionName": "2.2.4",
+      "notes": "Saved accounts switcher, auto roll number, Subject absent/present logs, pull-to-refresh on all pages, Web batch cache fix, Play In-App Updates, silent Watch refresh & bezel scroll"
+    },
+    {
+      "versionCode": 221,
+      "versionName": "2.2.3",
+      "notes": "Clinical Postings tab with round dial & roll lookup, Next Class pill widget"
+    },
+    {
+      "versionCode": 220,
+      "versionName": "2.2.2",
+      "notes": "Clear Crystal widget glass & sleek 54dp pill height"
+    },
+    {
+      "versionCode": 219,
+      "versionName": "2.2.1",
+      "notes": "Header declutter, Subjects unreachable (!) & Completed pill, widget settings & previews"
+    },
+    {
+      "versionCode": 218,
+      "versionName": "2.2.0",
+      "notes": "3 minimalist home-screen widgets & Wear OS companion app bridge"
+    },
+    {
+      "versionCode": 217,
+      "versionName": "2.1.7",
+      "notes": "Google Play Store integrity verification"
+    },
+    {
+      "versionCode": 215,
+      "versionName": "2.1.5",
+      "notes": "Plain-English copy overhaul & Flags guide"
+    },
+    {
+      "versionCode": 210,
+      "versionName": "2.1.0",
+      "notes": "First official Google Play Store release"
+    }
+  ]
 }

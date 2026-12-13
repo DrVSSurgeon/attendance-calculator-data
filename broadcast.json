@@ -1,0 +1,14 @@
+{
+  "id": "",
+  "active": false,
+  "title": "",
+  "message": "",
+  "tone": "info",
+  "targetBatches": [
+    "all"
+  ],
+  "dismissible": true,
+  "createdAt": null,
+  "expiresAt": null,
+  "recentHistory": []
+}
